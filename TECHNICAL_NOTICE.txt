@@ -1,0 +1,16 @@
+NADA — THE CITY IN MOTION
+Technical notice and development recommendation
+
+TECHNICAL NOTICE
+• The website is delivered as one self-contained index.html file. The NADA logo is embedded directly in the page.
+• Character walking, arm and leg cycles, city movement, street transitions and scene changes are animated with CSS and SVG.
+• Character dialogue is generated at runtime with the browser's built-in Speech Synthesis API. Each character has a distinct speech rate and pitch profile to create recognisably different, lightly robotic but human-like voices.
+• The exact voice quality and available English voice options depend on the visitor's operating system, browser and installed speech voices. The website does not bundle recorded voice files or a cloud text-to-speech service.
+• The first Play action starts the dialogue after a user gesture, which is important because mobile browsers commonly block automatic audio.
+• The page is responsive for mobile and desktop. Voice playback requires a browser that supports SpeechSynthesis; if unavailable, the dialogue text remains visible in the dialogue panel.
+• No backend, database, account or external JavaScript library is required.
+
+DEVELOPMENT RECOMMENDATION
+For the next production stage, retain this story-led city-walk format and commission or generate consistent character animation assets, then add timed lip-sync and richer facial acting. If a fixed, identical voice on every device is essential, replace browser speech synthesis with licensed, pre-rendered voice audio or a dedicated text-to-speech service. Test the experience on several Android and desktop browsers before public launch, especially voice selection, playback interruption and mobile audio permissions.
+
+This build is an animated 2D/SVG web experience, not a full 3D animated film. Character movement and synthesized dialogue are implemented in the website itself.
