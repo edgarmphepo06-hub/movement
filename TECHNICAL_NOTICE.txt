@@ -1,16 +1,14 @@
-NADA — THE CITY IN MOTION
-Technical notice and development recommendation
+NADA — CITY IN MOTION
+AUDIO-ENABLED CLIENT HANDOVER
 
-TECHNICAL NOTICE
-• The website is delivered as one self-contained index.html file. The NADA logo is embedded directly in the page.
-• Character walking, arm and leg cycles, city movement, street transitions and scene changes are animated with CSS and SVG.
-• Character dialogue is generated at runtime with the browser's built-in Speech Synthesis API. Each character has a distinct speech rate and pitch profile to create recognisably different, lightly robotic but human-like voices.
-• The exact voice quality and available English voice options depend on the visitor's operating system, browser and installed speech voices. The website does not bundle recorded voice files or a cloud text-to-speech service.
-• The first Play action starts the dialogue after a user gesture, which is important because mobile browsers commonly block automatic audio.
-• The page is responsive for mobile and desktop. Voice playback requires a browser that supports SpeechSynthesis; if unavailable, the dialogue text remains visible in the dialogue panel.
-• No backend, database, account or external JavaScript library is required.
+This release uses a self-contained MP3 dialogue soundtrack embedded directly in index.html. It does not depend on the browser SpeechSynthesis API, installed system voices, or a third-party audio service. Standard HTML5 audio playback is used for broad compatibility across current mobile and desktop browsers.
 
-DEVELOPMENT RECOMMENDATION
-For the next production stage, retain this story-led city-walk format and commission or generate consistent character animation assets, then add timed lip-sync and richer facial acting. If a fixed, identical voice on every device is essential, replace browser speech synthesis with licensed, pre-rendered voice audio or a dedicated text-to-speech service. Test the experience on several Android and desktop browsers before public launch, especially voice selection, playback interruption and mobile audio permissions.
+The soundtrack contains the complete character dialogue. The active character, captions, speaking animation, scene progression, pause/resume, mute, replay and scene navigation are synchronised to the audio timeline. The initial Play action starts audio in response to a direct user gesture, in line with mobile browser autoplay policies.
 
-This build is an animated 2D/SVG web experience, not a full 3D animated film. Character movement and synthesized dialogue are implemented in the website itself.
+The audio is synthetic TTS rendered into an MP3 file and embedded in the page. Voice tone may sound more synthetic than a human voice recording. The page remains a single-file HTML deliverable; no separate audio asset is required.
+
+For best results, use an up-to-date browser, enable device media volume, and press Play. Browsers may still enforce user interaction before audio starts; the website provides an explicit Play control for this reason.
+
+NADA — Next Level Advanced Digital Administration
+https://nadadigital.net | nadadigital@nadadigital.net
+© 2026 NADA. All rights reserved.
